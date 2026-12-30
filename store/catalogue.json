@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "apps": [
     {
       "kind": "flatpak",
@@ -325,5 +325,32 @@
       "hidden": true
     }
   ],
-  "revoked": []
+  "revoked": [
+    "spotify-web",
+    "com.visualstudio.code",
+    "com.microsoft.Edge",
+    "com.github.IsmaelMartinez.teams_for_linux",
+    "ms-word",
+    "ms-excel",
+    "ms-powerpoint",
+    "ms-outlook",
+    "ms-onenote",
+    "ms-onedrive",
+    "ms-365",
+    "ms-office-exe",
+    "ms-vscode-web",
+    "io.github.shiftey.Desktop",
+    "github",
+    "libreoffice-writer",
+    "libreoffice-calc",
+    "libreoffice-impress",
+    "vlc",
+    "gimp",
+    "inkscape",
+    "audacity",
+    "obs-studio",
+    "thunderbird",
+    "transmission-gtk",
+    "keepassxc"
+  ]
 }
